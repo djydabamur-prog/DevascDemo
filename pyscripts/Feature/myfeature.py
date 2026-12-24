@@ -1,0 +1,9 @@
+def greet(name: str = "World") -> str:
+    """Return a greeting for the given name."""
+    return f"Hello, {name}!"
+
+
+if __name__ == "__main__":
+    print(greet())
+    print("w"elcome to DevAsc")
+          
